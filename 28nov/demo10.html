@@ -1,0 +1,48 @@
+<html>
+    <head>
+        <script>
+            function validation(){
+                var firstname, reg1 ,mobile, reg2, password, reg3
+
+                firstname = document.getElementById("firstname").value
+                reg1 = /^[a-zA-Z]+$/
+
+                mobile = document.getElementById("mobileno").value
+                reg2 = /^[6-9]\d{9}$/
+
+                password = document.getElementById("password").value
+                reg3 = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$/
+
+                if(firstname.length==0){
+                    alert("Please enter your first name")
+                }
+                else if(!reg1.test(firstname)){
+                    alert("Please enter only character")
+                }
+                else if(mobile.length==0){
+                    alert("Please enter mobile number")
+                }
+                else if(!reg2.test(mobile)){
+                    alert("Please enter valid mobile number")
+                }
+                if(password.length==0){
+                    alert("Please enter password")
+                }
+                else if(!reg3.test(password)){
+                    alert("Please enter valid password")
+                }
+
+             }
+        </script>
+    </head>
+    <body>
+        first name<input type ="text" id ="firstname">
+        <br>
+        mobile number<input type="text" id = "mobileno" maxlength = "10">
+        <br>
+        password<input type="password" id = "password" maxlength = "13" minlength="8">
+        <br>
+        <input type="button" value="create profile" onclick="validation()">
+
+    </body>
+</html>

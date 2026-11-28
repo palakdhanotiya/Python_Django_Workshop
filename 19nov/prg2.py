@@ -1,0 +1,11 @@
+#prg. for creatinga file
+fp = open("myfile.txt","w")
+print(type(fp))
+print("File name : ",fp.name)
+print("File mode : ",fp.mode)
+print("File status :",fp.closed)
+data = input("Enter data in a file : ")
+fp.write(data)
+print("file created")
+fp.close()
+print("File status :",fp.closed)
