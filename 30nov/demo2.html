@@ -1,0 +1,38 @@
+<html>
+    <head>
+        <style>
+            .container
+            {
+               background-color: black;
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: space-around;
+            }
+            .container div{
+                
+                padding: 20px;
+                background-color: rgb(73, 2, 24);
+                color: white;
+                flex: 1 1 20px;
+                margin: 10px;
+            }
+            @media (max-width:600px)
+            {
+                .container
+                {
+                    flex-direction: column;
+                }
+            }
+
+        </style>
+    </head>
+    <body>
+             
+         <div class = "container">
+            <div>Login</div>
+            <div>Sign Up</div>
+            <div>Sign Out</div>
+        </div>
+      
+    </body>
+</html>
